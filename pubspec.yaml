@@ -1,0 +1,96 @@
+name: mental_health_app
+description: "A mental health reading and wellness companion app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  shared_preferences: ^2.3.4
+  fl_chart: ^0.70.2
+  intl: ^0.20.2
+  url_launcher: ^6.3.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/bible/by_book/
+    - assets/bible/by_chapter/01_Genesis/
+    - assets/bible/by_chapter/02_Exodus/
+    - assets/bible/by_chapter/03_Leviticus/
+    - assets/bible/by_chapter/04_Numbers/
+    - assets/bible/by_chapter/05_Deuteronomy/
+    - assets/bible/by_chapter/06_Joshua/
+    - assets/bible/by_chapter/07_Judges/
+    - assets/bible/by_chapter/08_Ruth/
+    - assets/bible/by_chapter/09_I_Samuel/
+    - assets/bible/by_chapter/10_II_Samuel/
+    - assets/bible/by_chapter/11_I_Kings/
+    - assets/bible/by_chapter/12_II_Kings/
+    - assets/bible/by_chapter/13_I_Chronicles/
+    - assets/bible/by_chapter/14_II_Chronicles/
+    - assets/bible/by_chapter/15_Ezra/
+    - assets/bible/by_chapter/16_Nehemiah/
+    - assets/bible/by_chapter/17_Esther/
+    - assets/bible/by_chapter/18_Job/
+    - assets/bible/by_chapter/19_Psalms/
+    - assets/bible/by_chapter/20_Proverbs/
+    - assets/bible/by_chapter/21_Ecclesiastes/
+    - assets/bible/by_chapter/22_Song_of_Solomon/
+    - assets/bible/by_chapter/23_Isaiah/
+    - assets/bible/by_chapter/24_Jeremiah/
+    - assets/bible/by_chapter/25_Lamentations/
+    - assets/bible/by_chapter/26_Ezekiel/
+    - assets/bible/by_chapter/27_Daniel/
+    - assets/bible/by_chapter/28_Hosea/
+    - assets/bible/by_chapter/29_Joel/
+    - assets/bible/by_chapter/30_Amos/
+    - assets/bible/by_chapter/31_Obadiah/
+    - assets/bible/by_chapter/32_Jonah/
+    - assets/bible/by_chapter/33_Micah/
+    - assets/bible/by_chapter/34_Nahum/
+    - assets/bible/by_chapter/35_Habakkuk/
+    - assets/bible/by_chapter/36_Zephaniah/
+    - assets/bible/by_chapter/37_Haggai/
+    - assets/bible/by_chapter/38_Zechariah/
+    - assets/bible/by_chapter/39_Malachi/
+    - assets/bible/by_chapter/40_Matthew/
+    - assets/bible/by_chapter/41_Mark/
+    - assets/bible/by_chapter/42_Luke/
+    - assets/bible/by_chapter/43_John/
+    - assets/bible/by_chapter/44_Acts/
+    - assets/bible/by_chapter/45_Romans/
+    - assets/bible/by_chapter/46_I_Corinthians/
+    - assets/bible/by_chapter/47_II_Corinthians/
+    - assets/bible/by_chapter/48_Galatians/
+    - assets/bible/by_chapter/49_Ephesians/
+    - assets/bible/by_chapter/50_Philippians/
+    - assets/bible/by_chapter/51_Colossians/
+    - assets/bible/by_chapter/52_I_Thessalonians/
+    - assets/bible/by_chapter/53_II_Thessalonians/
+    - assets/bible/by_chapter/54_I_Timothy/
+    - assets/bible/by_chapter/55_II_Timothy/
+    - assets/bible/by_chapter/56_Titus/
+    - assets/bible/by_chapter/57_Philemon/
+    - assets/bible/by_chapter/58_Hebrews/
+    - assets/bible/by_chapter/59_James/
+    - assets/bible/by_chapter/60_I_Peter/
+    - assets/bible/by_chapter/61_II_Peter/
+    - assets/bible/by_chapter/62_I_John/
+    - assets/bible/by_chapter/63_II_John/
+    - assets/bible/by_chapter/64_III_John/
+    - assets/bible/by_chapter/65_Jude/
+    - assets/bible/by_chapter/66_Revelation_of_John/
